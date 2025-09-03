@@ -1,0 +1,23 @@
+# Core framework
+chalice==1.31.0
+python-dotenv==1.1.0
+
+# LLM and AI libraries - let pip resolve compatible versions
+langchain
+langchain-openai
+langchain-mistralai
+langchain-google-genai
+openai
+mistralai
+google-generativeai
+
+# Database
+pymongo==4.6.3
+
+# Utilities
+pydantic
+requests
+python-jose
+
+# AWS (only if needed for deployment)
+boto3==1.35.65
